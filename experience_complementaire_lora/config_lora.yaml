@@ -1,0 +1,55 @@
+# =============================================================================
+# IND3_lora : expérience EXPLORATOIRE isolée (voir PROTOCOLE_AMENDEMENT.md)
+# Tous les paramètres sont FIXÉS ici AVANT le premier lancement.
+# =============================================================================
+
+# Modèle de base : le même que l'expérience principale, lu en local (aucun téléchargement).
+model_dir: ../cache/hf/hub/models--stable-diffusion-v1-5--stable-diffusion-inpainting/snapshots/8a4288a76071f7280aedbdb3253bdb9e9d5d84bb
+
+seeds: [42, 43, 44]          # graines de génération et de détection (identiques au protocole)
+n_per_category: 120          # même budget que R2 et R3
+
+generation:                  # les 3 « réglages gratuits »
+  diffusion_size: 512
+  steps: 30                  # inchangé
+  guidance_scale: 10.0       # 7,5 -> 10
+  negative_prompt: null      # prompt négatif « blurry, unrealistic... » retiré
+  composite_outside_mask: true   # inchangé (pixels hors masque recopiés)
+  # Grands masques qui suivent la forme de l'objet : un disque de rayon
+  # tiré dans [r_min, r_max] (pixels à 512), centré sur l'objet, intersecté
+  # avec la zone objet. Surface visée : [frac_min, frac_max] de l'image.
+  mask_radius: [36, 72]
+  mask_frac: [0.015, 0.08]
+  mask_dilate_px: 9          # même dilatation que l'original pour l'étiquette
+
+lora:
+  train_seed: 0
+  rank: 8
+  alpha: 8
+  targets: [to_q, to_k, to_v, to_out.0]   # couches d'attention de l'UNet
+  resolution: 512
+  micro_steps: 2000          # passes avant/arrière par catégorie (FIXÉ)
+  grad_accum: 4              # => 500 mises à jour, lot effectif 4
+  lr: 1.0e-4
+  weight_decay: 1.0e-2
+  mask_dilate_px: 15         # masque d'entraînement = masque réel dilaté
+  random_crop_from: 544      # décalage aléatoire (pas de retournement : il crée de faux cable_swap)
+  # Données : UNIQUEMENT real_train_defects de configs/splits.json (K = 3 par type connu).
+
+# Prompts : un modèle de phrase par type CONNU (les types rares ne sont jamais nommés).
+prompt_template: "macro photo of a {cat} with a {type} defect, industrial defect"
+temoin_prompt: "clean intact undamaged surface, same material and color, seamless, realistic industrial photograph, high detail"
+
+# Jeux générés (mêmes images de base et mêmes masques pour les trois, appariement par graine) :
+#   reglages      : réglages gratuits, sans LoRA, prompts de défaut d'origine
+#   lora          : réglages gratuits + LoRA, prompts par type connu
+#   temoin_grand  : mêmes grands masques, sans LoRA, prompt « surface intacte »
+kinds: [reglages, lora, temoin_grand]
+
+# Configurations de détection (même détecteur, mêmes graines, même évaluation) :
+#   R1_reel (recalculé, contrôle de cohérence), R3_reglages, R3_lora, temoin_grand
+# Comparaisons pré-déclarées : R3_lora - R1_reel, R3_lora - temoin_grand,
+#   R3_lora - R2_aug_classique (lu dans results du code principal, lecture seule),
+#   R3_reglages - R1_reel, R3_lora - R3_reglages.
+# Règle de décision : celle du protocole (moyenne > 0, IC 95 % bootstrap apparié
+# hors de 0 avec 1000 tirages, écart > écart-type inter-graines).

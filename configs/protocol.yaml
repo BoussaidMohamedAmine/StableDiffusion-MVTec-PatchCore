@@ -1,0 +1,109 @@
+# =============================================================================
+# IND-3 — Protocole expérimental FIGÉ (rédigé avant toute exécution)
+# Toute modification après le premier run doit être signalée dans l'article.
+# =============================================================================
+
+question: >
+  Ajouter des défauts générés par diffusion améliore-t-il la détection de
+  défauts rares, ou ne fait-il que dupliquer les cas déjà présents dans les
+  données ?
+
+data:
+  root: data/mvtec
+  image_size: 256
+  categories: [cable, transistor, screw]
+  # bottle exclue : AUROC image = 1,000 en non supervisé (effet plafond, v3).
+
+  # Définition opérationnelle de « défaut rare » : type de défaut ABSENT des
+  # données étiquetées d'entraînement. Règle déterministe : les floor(n/2)
+  # types ayant le moins d'images de test (égalités : ordre alphabétique).
+  rare_rule: fewest_images_half
+  # Nombre d'exemples réels étiquetés par type « connu » (retirés de l'évaluation).
+  k_real_per_known_type: 3
+  split_seed: 0            # sélection des K exemples réels et split normal train/val
+  val_normal_fraction: 0.10  # train/good tenu à l'écart : normalisation des scores
+
+seeds: [42, 43, 44]
+
+generator:
+  model_id: stable-diffusion-v1-5/stable-diffusion-inpainting
+  n_per_category: 120
+  diffusion_size: 512
+  steps: 30
+  guidance_scale: 7.5
+  # Pixels hors masque recollés depuis l'image source (évite le flou VAE global).
+  composite_outside_mask: true
+  # Aucun flip/rotation des images de base (le flip crée de faux « cable_swap »).
+  flip_base: false
+  # Les prompts ne nomment que des types CONNUS + des dommages génériques ;
+  # les types rares ne sont jamais nommés.
+
+regimes:
+  R1_reel: "train/good + K défauts réels par type connu"
+  R2_aug_classique: "R1 + 120 copies augmentées (géométrie douce + photométrie) des défauts réels"
+  R3_synthetique: "R1 + 120 défauts synthétiques par diffusion (masques sauvegardés)"
+
+augmentation_R2:
+  n_total: 120             # même budget que R3
+  rotation_deg: 10
+  translate_px: 16
+  scale: [0.9, 1.1]
+  brightness: 0.2
+  contrast: 0.2
+  blur_p: 0.3
+  hflip: false
+
+detector:
+  backbone: wide_resnet50_2 (ImageNet, gelé), couches layer2+layer3
+  feature_dim: 1024
+  coreset_ratio: 0.10
+  projection_dim: 128
+  head: régression logistique sur features de patch, L2=1e-3, classes équilibrées
+  positive_patch_min_mask_fraction: 0.25
+  n_negative_normal_patches: 30000
+  fusion: "z(PatchCore) + z(tête), z calculé sur train/good tenu à l'écart"
+  smoothing_sigma: 4
+  image_score: max de la carte
+
+metrics:
+  detection: [auroc_image, auroc_pixel, aupro_0.3]
+  subsets: [all, known, rare]
+  primary_endpoints:
+    - "AUROC image et AUPRO sur types RARES : R3 − R2 et R3 − R1"
+  decision_rule: >
+    Un gain est retenu seulement si (a) la moyenne sur 3 graines est positive,
+    (b) l'IC 95 % bootstrap apparié (1000 rééchantillonnages des images de test)
+    exclut 0 et (c) l'écart dépasse l'écart-type inter-graines.
+  bootstrap_resamples: 1000
+  generative:
+    fidelity: [KID, FID (features Inception, n faible : indicatif)]
+    utility: gain de détection (ci-dessus)
+    risk:
+      - distance au plus proche défaut réel connu (DINOv2, découpes de défaut)
+      - seuil de quasi-duplication = 5e centile des distances réel->réel
+      - ratio d1/d2 < 1/3 (Gu et al.)
+      - témoin positif : copies augmentées de R2
+    coverage: density/coverage k=5 (Naeem et al. 2020)
+
+ablations:   # toutes sur 3 graines × 3 catégories
+  - patchcore_seul        # aucun défaut utilisé
+  - tete_seule            # sans fusion PatchCore
+  - synthetique_seul      # R3 sans les K défauts réels
+  - dose                  # N synthétiques ∈ {30, 60, 120}
+  - sans_quasi_dupliques  # R3 privé des synthétiques sous le seuil
+  - temoin_inpainting     # inpainting « surface intacte » (artefacts sans défaut)
+
+error_analysis:
+  threshold: 99e centile des scores image sur train/good tenu à l'écart
+  typology: [type de défaut, connu/rare, surface du masque, local/global]
+
+# -----------------------------------------------------------------------------
+# AMENDEMENT 1 (2026-12-12, 11 h 35) — ajouté après inspection visuelle des
+# synthétiques de la graine 42 et AVANT l'exécution de l'expérience complète.
+# Analyse EXPLORATOIRE, non pré-enregistrée, rapportée comme telle :
+#   posthoc_synth_visibles : R1 + synthétiques dont l'écart moyen dans le masque
+#   est >= 10 niveaux de gris (défauts effectivement visibles).
+# Motivation : une part des inpaintings modifie à peine la zone (écart < 5).
+# Correctif technique sans effet sur le protocole : placement des masques
+# restreint à l'objet (le premier essai plaçait des masques sur le fond).
+# -----------------------------------------------------------------------------

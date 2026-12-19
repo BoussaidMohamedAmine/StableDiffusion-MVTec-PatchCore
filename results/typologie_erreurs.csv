@@ -1,0 +1,352 @@
+categorie,seed,config,axe,valeur,n,taux_manques
+cable,42,R1_reel,groupe,known,39,0.0
+cable,42,R1_reel,groupe,rare,41,0.04878048780487805
+cable,42,R1_reel,type,bent_wire,10,0.0
+cable,42,R1_reel,type,cable_swap,9,0.0
+cable,42,R1_reel,type,combined,11,0.0
+cable,42,R1_reel,type,cut_inner_insulation,11,0.0
+cable,42,R1_reel,type,cut_outer_insulation,10,0.0
+cable,42,R1_reel,type,missing_cable,9,0.0
+cable,42,R1_reel,type,missing_wire,10,0.1
+cable,42,R1_reel,type,poke_insulation,10,0.1
+cable,42,R1_reel,portee,global,39,0.02564102564102564
+cable,42,R1_reel,portee,local,41,0.024390243902439025
+cable,42,R1_reel,surface,"<0,5 %",2,0.5
+cable,42,R1_reel,surface,"0,5-2 %",19,0.0
+cable,42,R1_reel,surface,>2 %,59,0.01694915254237288
+cable,42,R1_reel,faux_positifs,good,58,0.08620689655172414
+cable,42,R2_aug_classique,groupe,known,39,0.0
+cable,42,R2_aug_classique,groupe,rare,41,0.0975609756097561
+cable,42,R2_aug_classique,type,bent_wire,10,0.0
+cable,42,R2_aug_classique,type,cable_swap,9,0.0
+cable,42,R2_aug_classique,type,combined,11,0.0
+cable,42,R2_aug_classique,type,cut_inner_insulation,11,0.0
+cable,42,R2_aug_classique,type,cut_outer_insulation,10,0.1
+cable,42,R2_aug_classique,type,missing_cable,9,0.0
+cable,42,R2_aug_classique,type,missing_wire,10,0.1
+cable,42,R2_aug_classique,type,poke_insulation,10,0.2
+cable,42,R2_aug_classique,portee,global,39,0.02564102564102564
+cable,42,R2_aug_classique,portee,local,41,0.07317073170731707
+cable,42,R2_aug_classique,surface,"<0,5 %",2,0.5
+cable,42,R2_aug_classique,surface,"0,5-2 %",19,0.10526315789473684
+cable,42,R2_aug_classique,surface,>2 %,59,0.01694915254237288
+cable,42,R2_aug_classique,faux_positifs,good,58,0.0
+cable,42,R3_synthetique,groupe,known,39,0.02564102564102564
+cable,42,R3_synthetique,groupe,rare,41,0.0975609756097561
+cable,42,R3_synthetique,type,bent_wire,10,0.0
+cable,42,R3_synthetique,type,cable_swap,9,0.1111111111111111
+cable,42,R3_synthetique,type,combined,11,0.0
+cable,42,R3_synthetique,type,cut_inner_insulation,11,0.0
+cable,42,R3_synthetique,type,cut_outer_insulation,10,0.0
+cable,42,R3_synthetique,type,missing_cable,9,0.0
+cable,42,R3_synthetique,type,missing_wire,10,0.1
+cable,42,R3_synthetique,type,poke_insulation,10,0.3
+cable,42,R3_synthetique,portee,global,39,0.05128205128205128
+cable,42,R3_synthetique,portee,local,41,0.07317073170731707
+cable,42,R3_synthetique,surface,"<0,5 %",2,0.5
+cable,42,R3_synthetique,surface,"0,5-2 %",19,0.05263157894736842
+cable,42,R3_synthetique,surface,>2 %,59,0.05084745762711865
+cable,42,R3_synthetique,faux_positifs,good,58,0.0
+cable,43,R1_reel,groupe,known,39,0.0
+cable,43,R1_reel,groupe,rare,41,0.04878048780487805
+cable,43,R1_reel,type,bent_wire,10,0.0
+cable,43,R1_reel,type,cable_swap,9,0.0
+cable,43,R1_reel,type,combined,11,0.0
+cable,43,R1_reel,type,cut_inner_insulation,11,0.0
+cable,43,R1_reel,type,cut_outer_insulation,10,0.0
+cable,43,R1_reel,type,missing_cable,9,0.0
+cable,43,R1_reel,type,missing_wire,10,0.1
+cable,43,R1_reel,type,poke_insulation,10,0.1
+cable,43,R1_reel,portee,global,39,0.02564102564102564
+cable,43,R1_reel,portee,local,41,0.024390243902439025
+cable,43,R1_reel,surface,"<0,5 %",2,0.5
+cable,43,R1_reel,surface,"0,5-2 %",19,0.0
+cable,43,R1_reel,surface,>2 %,59,0.01694915254237288
+cable,43,R1_reel,faux_positifs,good,58,0.06896551724137931
+cable,43,R2_aug_classique,groupe,known,39,0.02564102564102564
+cable,43,R2_aug_classique,groupe,rare,41,0.12195121951219512
+cable,43,R2_aug_classique,type,bent_wire,10,0.0
+cable,43,R2_aug_classique,type,cable_swap,9,0.1111111111111111
+cable,43,R2_aug_classique,type,combined,11,0.0
+cable,43,R2_aug_classique,type,cut_inner_insulation,11,0.0
+cable,43,R2_aug_classique,type,cut_outer_insulation,10,0.1
+cable,43,R2_aug_classique,type,missing_cable,9,0.0
+cable,43,R2_aug_classique,type,missing_wire,10,0.1
+cable,43,R2_aug_classique,type,poke_insulation,10,0.3
+cable,43,R2_aug_classique,portee,global,39,0.05128205128205128
+cable,43,R2_aug_classique,portee,local,41,0.0975609756097561
+cable,43,R2_aug_classique,surface,"<0,5 %",2,0.5
+cable,43,R2_aug_classique,surface,"0,5-2 %",19,0.10526315789473684
+cable,43,R2_aug_classique,surface,>2 %,59,0.05084745762711865
+cable,43,R2_aug_classique,faux_positifs,good,58,0.0
+cable,43,R3_synthetique,groupe,known,39,0.02564102564102564
+cable,43,R3_synthetique,groupe,rare,41,0.07317073170731707
+cable,43,R3_synthetique,type,bent_wire,10,0.0
+cable,43,R3_synthetique,type,cable_swap,9,0.1111111111111111
+cable,43,R3_synthetique,type,combined,11,0.0
+cable,43,R3_synthetique,type,cut_inner_insulation,11,0.0
+cable,43,R3_synthetique,type,cut_outer_insulation,10,0.1
+cable,43,R3_synthetique,type,missing_cable,9,0.0
+cable,43,R3_synthetique,type,missing_wire,10,0.1
+cable,43,R3_synthetique,type,poke_insulation,10,0.1
+cable,43,R3_synthetique,portee,global,39,0.05128205128205128
+cable,43,R3_synthetique,portee,local,41,0.04878048780487805
+cable,43,R3_synthetique,surface,"<0,5 %",2,0.5
+cable,43,R3_synthetique,surface,"0,5-2 %",19,0.0
+cable,43,R3_synthetique,surface,>2 %,59,0.05084745762711865
+cable,43,R3_synthetique,faux_positifs,good,58,0.017241379310344827
+cable,44,R1_reel,groupe,known,39,0.0
+cable,44,R1_reel,groupe,rare,41,0.04878048780487805
+cable,44,R1_reel,type,bent_wire,10,0.0
+cable,44,R1_reel,type,cable_swap,9,0.0
+cable,44,R1_reel,type,combined,11,0.0
+cable,44,R1_reel,type,cut_inner_insulation,11,0.0
+cable,44,R1_reel,type,cut_outer_insulation,10,0.0
+cable,44,R1_reel,type,missing_cable,9,0.0
+cable,44,R1_reel,type,missing_wire,10,0.1
+cable,44,R1_reel,type,poke_insulation,10,0.1
+cable,44,R1_reel,portee,global,39,0.02564102564102564
+cable,44,R1_reel,portee,local,41,0.024390243902439025
+cable,44,R1_reel,surface,"<0,5 %",2,0.5
+cable,44,R1_reel,surface,"0,5-2 %",19,0.0
+cable,44,R1_reel,surface,>2 %,59,0.01694915254237288
+cable,44,R1_reel,faux_positifs,good,58,0.06896551724137931
+cable,44,R2_aug_classique,groupe,known,39,0.0
+cable,44,R2_aug_classique,groupe,rare,41,0.07317073170731707
+cable,44,R2_aug_classique,type,bent_wire,10,0.0
+cable,44,R2_aug_classique,type,cable_swap,9,0.0
+cable,44,R2_aug_classique,type,combined,11,0.0
+cable,44,R2_aug_classique,type,cut_inner_insulation,11,0.0
+cable,44,R2_aug_classique,type,cut_outer_insulation,10,0.1
+cable,44,R2_aug_classique,type,missing_cable,9,0.0
+cable,44,R2_aug_classique,type,missing_wire,10,0.1
+cable,44,R2_aug_classique,type,poke_insulation,10,0.1
+cable,44,R2_aug_classique,portee,global,39,0.02564102564102564
+cable,44,R2_aug_classique,portee,local,41,0.04878048780487805
+cable,44,R2_aug_classique,surface,"<0,5 %",2,0.5
+cable,44,R2_aug_classique,surface,"0,5-2 %",19,0.05263157894736842
+cable,44,R2_aug_classique,surface,>2 %,59,0.01694915254237288
+cable,44,R2_aug_classique,faux_positifs,good,58,0.0
+cable,44,R3_synthetique,groupe,known,39,0.02564102564102564
+cable,44,R3_synthetique,groupe,rare,41,0.04878048780487805
+cable,44,R3_synthetique,type,bent_wire,10,0.0
+cable,44,R3_synthetique,type,cable_swap,9,0.1111111111111111
+cable,44,R3_synthetique,type,combined,11,0.0
+cable,44,R3_synthetique,type,cut_inner_insulation,11,0.0
+cable,44,R3_synthetique,type,cut_outer_insulation,10,0.0
+cable,44,R3_synthetique,type,missing_cable,9,0.0
+cable,44,R3_synthetique,type,missing_wire,10,0.1
+cable,44,R3_synthetique,type,poke_insulation,10,0.1
+cable,44,R3_synthetique,portee,global,39,0.05128205128205128
+cable,44,R3_synthetique,portee,local,41,0.024390243902439025
+cable,44,R3_synthetique,surface,"<0,5 %",2,0.5
+cable,44,R3_synthetique,surface,"0,5-2 %",19,0.0
+cable,44,R3_synthetique,surface,>2 %,59,0.03389830508474576
+cable,44,R3_synthetique,faux_positifs,good,58,0.017241379310344827
+transistor,42,R1_reel,groupe,known,14,0.0
+transistor,42,R1_reel,groupe,rare,20,0.0
+transistor,42,R1_reel,type,bent_lead,10,0.0
+transistor,42,R1_reel,type,cut_lead,10,0.0
+transistor,42,R1_reel,type,damaged_case,7,0.0
+transistor,42,R1_reel,type,misplaced,7,0.0
+transistor,42,R1_reel,portee,global,7,0.0
+transistor,42,R1_reel,portee,local,27,0.0
+transistor,42,R1_reel,surface,"<0,5 %",3,0.0
+transistor,42,R1_reel,surface,"0,5-2 %",15,0.0
+transistor,42,R1_reel,surface,>2 %,16,0.0
+transistor,42,R1_reel,faux_positifs,good,60,0.0
+transistor,42,R2_aug_classique,groupe,known,14,0.0
+transistor,42,R2_aug_classique,groupe,rare,20,0.05
+transistor,42,R2_aug_classique,type,bent_lead,10,0.1
+transistor,42,R2_aug_classique,type,cut_lead,10,0.0
+transistor,42,R2_aug_classique,type,damaged_case,7,0.0
+transistor,42,R2_aug_classique,type,misplaced,7,0.0
+transistor,42,R2_aug_classique,portee,global,7,0.0
+transistor,42,R2_aug_classique,portee,local,27,0.037037037037037035
+transistor,42,R2_aug_classique,surface,"<0,5 %",3,0.3333333333333333
+transistor,42,R2_aug_classique,surface,"0,5-2 %",15,0.0
+transistor,42,R2_aug_classique,surface,>2 %,16,0.0
+transistor,42,R2_aug_classique,faux_positifs,good,60,0.016666666666666666
+transistor,42,R3_synthetique,groupe,known,14,0.0
+transistor,42,R3_synthetique,groupe,rare,20,0.0
+transistor,42,R3_synthetique,type,bent_lead,10,0.0
+transistor,42,R3_synthetique,type,cut_lead,10,0.0
+transistor,42,R3_synthetique,type,damaged_case,7,0.0
+transistor,42,R3_synthetique,type,misplaced,7,0.0
+transistor,42,R3_synthetique,portee,global,7,0.0
+transistor,42,R3_synthetique,portee,local,27,0.0
+transistor,42,R3_synthetique,surface,"<0,5 %",3,0.0
+transistor,42,R3_synthetique,surface,"0,5-2 %",15,0.0
+transistor,42,R3_synthetique,surface,>2 %,16,0.0
+transistor,42,R3_synthetique,faux_positifs,good,60,0.06666666666666667
+transistor,43,R1_reel,groupe,known,14,0.0
+transistor,43,R1_reel,groupe,rare,20,0.0
+transistor,43,R1_reel,type,bent_lead,10,0.0
+transistor,43,R1_reel,type,cut_lead,10,0.0
+transistor,43,R1_reel,type,damaged_case,7,0.0
+transistor,43,R1_reel,type,misplaced,7,0.0
+transistor,43,R1_reel,portee,global,7,0.0
+transistor,43,R1_reel,portee,local,27,0.0
+transistor,43,R1_reel,surface,"<0,5 %",3,0.0
+transistor,43,R1_reel,surface,"0,5-2 %",15,0.0
+transistor,43,R1_reel,surface,>2 %,16,0.0
+transistor,43,R1_reel,faux_positifs,good,60,0.016666666666666666
+transistor,43,R2_aug_classique,groupe,known,14,0.0
+transistor,43,R2_aug_classique,groupe,rare,20,0.0
+transistor,43,R2_aug_classique,type,bent_lead,10,0.0
+transistor,43,R2_aug_classique,type,cut_lead,10,0.0
+transistor,43,R2_aug_classique,type,damaged_case,7,0.0
+transistor,43,R2_aug_classique,type,misplaced,7,0.0
+transistor,43,R2_aug_classique,portee,global,7,0.0
+transistor,43,R2_aug_classique,portee,local,27,0.0
+transistor,43,R2_aug_classique,surface,"<0,5 %",3,0.0
+transistor,43,R2_aug_classique,surface,"0,5-2 %",15,0.0
+transistor,43,R2_aug_classique,surface,>2 %,16,0.0
+transistor,43,R2_aug_classique,faux_positifs,good,60,0.03333333333333333
+transistor,43,R3_synthetique,groupe,known,14,0.0
+transistor,43,R3_synthetique,groupe,rare,20,0.0
+transistor,43,R3_synthetique,type,bent_lead,10,0.0
+transistor,43,R3_synthetique,type,cut_lead,10,0.0
+transistor,43,R3_synthetique,type,damaged_case,7,0.0
+transistor,43,R3_synthetique,type,misplaced,7,0.0
+transistor,43,R3_synthetique,portee,global,7,0.0
+transistor,43,R3_synthetique,portee,local,27,0.0
+transistor,43,R3_synthetique,surface,"<0,5 %",3,0.0
+transistor,43,R3_synthetique,surface,"0,5-2 %",15,0.0
+transistor,43,R3_synthetique,surface,>2 %,16,0.0
+transistor,43,R3_synthetique,faux_positifs,good,60,0.05
+transistor,44,R1_reel,groupe,known,14,0.0
+transistor,44,R1_reel,groupe,rare,20,0.0
+transistor,44,R1_reel,type,bent_lead,10,0.0
+transistor,44,R1_reel,type,cut_lead,10,0.0
+transistor,44,R1_reel,type,damaged_case,7,0.0
+transistor,44,R1_reel,type,misplaced,7,0.0
+transistor,44,R1_reel,portee,global,7,0.0
+transistor,44,R1_reel,portee,local,27,0.0
+transistor,44,R1_reel,surface,"<0,5 %",3,0.0
+transistor,44,R1_reel,surface,"0,5-2 %",15,0.0
+transistor,44,R1_reel,surface,>2 %,16,0.0
+transistor,44,R1_reel,faux_positifs,good,60,0.016666666666666666
+transistor,44,R2_aug_classique,groupe,known,14,0.0
+transistor,44,R2_aug_classique,groupe,rare,20,0.0
+transistor,44,R2_aug_classique,type,bent_lead,10,0.0
+transistor,44,R2_aug_classique,type,cut_lead,10,0.0
+transistor,44,R2_aug_classique,type,damaged_case,7,0.0
+transistor,44,R2_aug_classique,type,misplaced,7,0.0
+transistor,44,R2_aug_classique,portee,global,7,0.0
+transistor,44,R2_aug_classique,portee,local,27,0.0
+transistor,44,R2_aug_classique,surface,"<0,5 %",3,0.0
+transistor,44,R2_aug_classique,surface,"0,5-2 %",15,0.0
+transistor,44,R2_aug_classique,surface,>2 %,16,0.0
+transistor,44,R2_aug_classique,faux_positifs,good,60,0.03333333333333333
+transistor,44,R3_synthetique,groupe,known,14,0.0
+transistor,44,R3_synthetique,groupe,rare,20,0.0
+transistor,44,R3_synthetique,type,bent_lead,10,0.0
+transistor,44,R3_synthetique,type,cut_lead,10,0.0
+transistor,44,R3_synthetique,type,damaged_case,7,0.0
+transistor,44,R3_synthetique,type,misplaced,7,0.0
+transistor,44,R3_synthetique,portee,global,7,0.0
+transistor,44,R3_synthetique,portee,local,27,0.0
+transistor,44,R3_synthetique,surface,"<0,5 %",3,0.0
+transistor,44,R3_synthetique,surface,"0,5-2 %",15,0.0
+transistor,44,R3_synthetique,surface,>2 %,16,0.0
+transistor,44,R3_synthetique,faux_positifs,good,60,0.06666666666666667
+screw,42,R1_reel,groupe,known,64,0.015625
+screw,42,R1_reel,groupe,rare,46,0.15217391304347827
+screw,42,R1_reel,type,manipulated_front,21,0.047619047619047616
+screw,42,R1_reel,type,scratch_head,21,0.0
+screw,42,R1_reel,type,scratch_neck,22,0.0
+screw,42,R1_reel,type,thread_side,23,0.30434782608695654
+screw,42,R1_reel,type,thread_top,23,0.0
+screw,42,R1_reel,portee,local,110,0.07272727272727272
+screw,42,R1_reel,surface,"<0,5 %",92,0.07608695652173914
+screw,42,R1_reel,surface,"0,5-2 %",18,0.05555555555555555
+screw,42,R1_reel,faux_positifs,good,41,0.024390243902439025
+screw,42,R2_aug_classique,groupe,known,64,0.015625
+screw,42,R2_aug_classique,groupe,rare,46,0.2391304347826087
+screw,42,R2_aug_classique,type,manipulated_front,21,0.047619047619047616
+screw,42,R2_aug_classique,type,scratch_head,21,0.0
+screw,42,R2_aug_classique,type,scratch_neck,22,0.0
+screw,42,R2_aug_classique,type,thread_side,23,0.43478260869565216
+screw,42,R2_aug_classique,type,thread_top,23,0.043478260869565216
+screw,42,R2_aug_classique,portee,local,110,0.10909090909090909
+screw,42,R2_aug_classique,surface,"<0,5 %",92,0.10869565217391304
+screw,42,R2_aug_classique,surface,"0,5-2 %",18,0.1111111111111111
+screw,42,R2_aug_classique,faux_positifs,good,41,0.0
+screw,42,R3_synthetique,groupe,known,64,0.171875
+screw,42,R3_synthetique,groupe,rare,46,0.34782608695652173
+screw,42,R3_synthetique,type,manipulated_front,21,0.23809523809523808
+screw,42,R3_synthetique,type,scratch_head,21,0.23809523809523808
+screw,42,R3_synthetique,type,scratch_neck,22,0.045454545454545456
+screw,42,R3_synthetique,type,thread_side,23,0.43478260869565216
+screw,42,R3_synthetique,type,thread_top,23,0.2608695652173913
+screw,42,R3_synthetique,portee,local,110,0.24545454545454545
+screw,42,R3_synthetique,surface,"<0,5 %",92,0.2608695652173913
+screw,42,R3_synthetique,surface,"0,5-2 %",18,0.16666666666666666
+screw,42,R3_synthetique,faux_positifs,good,41,0.17073170731707318
+screw,43,R1_reel,groupe,known,64,0.03125
+screw,43,R1_reel,groupe,rare,46,0.2391304347826087
+screw,43,R1_reel,type,manipulated_front,21,0.047619047619047616
+screw,43,R1_reel,type,scratch_head,21,0.047619047619047616
+screw,43,R1_reel,type,scratch_neck,22,0.0
+screw,43,R1_reel,type,thread_side,23,0.391304347826087
+screw,43,R1_reel,type,thread_top,23,0.08695652173913043
+screw,43,R1_reel,portee,local,110,0.11818181818181818
+screw,43,R1_reel,surface,"<0,5 %",92,0.13043478260869565
+screw,43,R1_reel,surface,"0,5-2 %",18,0.05555555555555555
+screw,43,R1_reel,faux_positifs,good,41,0.04878048780487805
+screw,43,R2_aug_classique,groupe,known,64,0.015625
+screw,43,R2_aug_classique,groupe,rare,46,0.21739130434782608
+screw,43,R2_aug_classique,type,manipulated_front,21,0.047619047619047616
+screw,43,R2_aug_classique,type,scratch_head,21,0.0
+screw,43,R2_aug_classique,type,scratch_neck,22,0.0
+screw,43,R2_aug_classique,type,thread_side,23,0.391304347826087
+screw,43,R2_aug_classique,type,thread_top,23,0.043478260869565216
+screw,43,R2_aug_classique,portee,local,110,0.1
+screw,43,R2_aug_classique,surface,"<0,5 %",92,0.09782608695652174
+screw,43,R2_aug_classique,surface,"0,5-2 %",18,0.1111111111111111
+screw,43,R2_aug_classique,faux_positifs,good,41,0.0
+screw,43,R3_synthetique,groupe,known,64,0.21875
+screw,43,R3_synthetique,groupe,rare,46,0.391304347826087
+screw,43,R3_synthetique,type,manipulated_front,21,0.2857142857142857
+screw,43,R3_synthetique,type,scratch_head,21,0.3333333333333333
+screw,43,R3_synthetique,type,scratch_neck,22,0.045454545454545456
+screw,43,R3_synthetique,type,thread_side,23,0.5652173913043478
+screw,43,R3_synthetique,type,thread_top,23,0.21739130434782608
+screw,43,R3_synthetique,portee,local,110,0.2909090909090909
+screw,43,R3_synthetique,surface,"<0,5 %",92,0.32608695652173914
+screw,43,R3_synthetique,surface,"0,5-2 %",18,0.1111111111111111
+screw,43,R3_synthetique,faux_positifs,good,41,0.17073170731707318
+screw,44,R1_reel,groupe,known,64,0.015625
+screw,44,R1_reel,groupe,rare,46,0.10869565217391304
+screw,44,R1_reel,type,manipulated_front,21,0.047619047619047616
+screw,44,R1_reel,type,scratch_head,21,0.0
+screw,44,R1_reel,type,scratch_neck,22,0.0
+screw,44,R1_reel,type,thread_side,23,0.17391304347826086
+screw,44,R1_reel,type,thread_top,23,0.043478260869565216
+screw,44,R1_reel,portee,local,110,0.05454545454545454
+screw,44,R1_reel,surface,"<0,5 %",92,0.06521739130434782
+screw,44,R1_reel,surface,"0,5-2 %",18,0.0
+screw,44,R1_reel,faux_positifs,good,41,0.04878048780487805
+screw,44,R2_aug_classique,groupe,known,64,0.015625
+screw,44,R2_aug_classique,groupe,rare,46,0.1956521739130435
+screw,44,R2_aug_classique,type,manipulated_front,21,0.047619047619047616
+screw,44,R2_aug_classique,type,scratch_head,21,0.0
+screw,44,R2_aug_classique,type,scratch_neck,22,0.0
+screw,44,R2_aug_classique,type,thread_side,23,0.34782608695652173
+screw,44,R2_aug_classique,type,thread_top,23,0.043478260869565216
+screw,44,R2_aug_classique,portee,local,110,0.09090909090909091
+screw,44,R2_aug_classique,surface,"<0,5 %",92,0.08695652173913043
+screw,44,R2_aug_classique,surface,"0,5-2 %",18,0.1111111111111111
+screw,44,R2_aug_classique,faux_positifs,good,41,0.07317073170731707
+screw,44,R3_synthetique,groupe,known,64,0.234375
+screw,44,R3_synthetique,groupe,rare,46,0.34782608695652173
+screw,44,R3_synthetique,type,manipulated_front,21,0.3333333333333333
+screw,44,R3_synthetique,type,scratch_head,21,0.3333333333333333
+screw,44,R3_synthetique,type,scratch_neck,22,0.045454545454545456
+screw,44,R3_synthetique,type,thread_side,23,0.43478260869565216
+screw,44,R3_synthetique,type,thread_top,23,0.2608695652173913
+screw,44,R3_synthetique,portee,local,110,0.2818181818181818
+screw,44,R3_synthetique,surface,"<0,5 %",92,0.29347826086956524
+screw,44,R3_synthetique,surface,"0,5-2 %",18,0.2222222222222222
+screw,44,R3_synthetique,faux_positifs,good,41,0.07317073170731707
